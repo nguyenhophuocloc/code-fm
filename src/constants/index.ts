@@ -1,0 +1,165 @@
+import {
+  AirVent,
+  Anchor,
+  Bird,
+  Cat,
+  Clock,
+  CloudRain,
+  Coffee,
+  Disc,
+  Flame,
+  Keyboard,
+  Moon,
+  Rocket,
+  Train,
+  Waves,
+  Wind,
+  Zap,
+} from 'lucide-react';
+export const MODE_COLORS = {
+  volume: {
+    bg: 'bg-blue-600',
+    border: 'border-blue-500/50',
+    text: 'text-blue-500',
+    shadow: 'shadow-blue-600/20',
+    glow: 'shadow-[0_0_40px_rgba(59,130,246,0.15)]',
+    accent: 'accent-blue-500',
+  },
+  filter: {
+    bg: 'bg-purple-600',
+    border: 'border-purple-500/50',
+    text: 'text-purple-500',
+    shadow: 'shadow-purple-600/20',
+    glow: 'shadow-[0_0_40px_rgba(168,85,247,0.15)]',
+    accent: 'accent-purple-500',
+  },
+  interval: {
+    bg: 'bg-amber-500',
+    border: 'border-amber-500/50',
+    text: 'text-amber-500',
+    shadow: 'shadow-amber-500/20',
+    glow: 'shadow-[0_0_40px_rgba(245,158,11,0.15)]',
+    accent: 'accent-amber-500',
+  },
+};
+
+export const SOUNDS = [
+  {
+    id: 'rain',
+    name: 'Rain',
+    icon: CloudRain,
+    query: 'heavy rain loop ambient',
+    type: 'loop',
+  },
+  {
+    id: 'thunder',
+    name: 'Thunder',
+    icon: Zap,
+    query: 'distant thunder crackle',
+    type: 'periodic',
+  },
+  {
+    id: 'wind',
+    name: 'Wind',
+    icon: Wind,
+    query: 'cold wind howling loop',
+    type: 'loop',
+  },
+  {
+    id: 'waves',
+    name: 'Waves',
+    icon: Waves,
+    query: 'ocean waves crashing loop',
+    type: 'loop',
+  },
+  {
+    id: 'fire',
+    name: 'Fire',
+    icon: Flame,
+    query: 'campfire crackling sparks loop',
+    type: 'loop',
+  },
+
+  // City
+  {
+    id: 'cafe',
+    name: 'Cafe',
+    icon: Coffee,
+    query: 'busy coffee shop ambiance',
+    type: 'loop',
+  },
+  {
+    id: 'train',
+    name: 'Train',
+    icon: Train,
+    query: 'train interior movement loop',
+    type: 'loop',
+  },
+  {
+    id: 'keyboard',
+    name: 'Keyboard',
+    icon: Keyboard,
+    query: 'mechanical keyboard typing',
+    type: 'loop',
+  },
+  {
+    id: 'space-drone',
+    name: 'Universe',
+    icon: Rocket,
+    query: 'deep space ambient drone loop',
+    type: 'loop',
+  },
+
+  //Animals
+  {
+    id: 'birds',
+    name: 'Birds',
+    icon: Bird,
+    query: 'forest birds chirping morning',
+    type: 'periodic',
+  },
+  {
+    id: 'cat',
+    name: 'Cat',
+    icon: Cat,
+    query: 'cat purring deep loop',
+    type: 'loop',
+  },
+  {
+    id: 'crickets',
+    name: 'Night',
+    icon: Moon,
+    query: 'crickets chirping night loop',
+    type: 'loop',
+  },
+
+  // Chill
+  {
+    id: 'fan',
+    name: 'Fan',
+    icon: AirVent,
+    query: 'electric fan hum loop',
+    type: 'loop',
+  },
+  {
+    id: 'clock',
+    name: 'Clock',
+    icon: Clock,
+    query: 'analog clock ticking',
+    type: 'periodic',
+  },
+  {
+    id: 'vinyl',
+    name: 'Vinyl',
+    icon: Disc,
+    query: 'vinyl record static crackle',
+    type: 'loop',
+  },
+  {
+    id: 'underwater',
+    name: 'Submarine',
+    icon: Anchor,
+    query: 'underwater bubbles ambient loop',
+    type: 'loop',
+  },
+] as const;
